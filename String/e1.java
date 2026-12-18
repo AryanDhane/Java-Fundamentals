@@ -3,6 +3,10 @@ package String;
 public class e1 {
 
     public static void main(String[] args) {
+    
+    
+        //String declaration   
+      
         String name = "Harry";
         System.out.println(name);
 
@@ -20,7 +24,7 @@ public class e1 {
        // frint all elements of string
 
         for(int i=0; i<Fullname.length(); i++){
-            System.out.print(Fullname.charAt(i));
+            System.out.println(Fullname.charAt(i));
         }
 
         // compare two strings
@@ -30,6 +34,13 @@ public class e1 {
         } else {
             System.out.println("Strings are not equal");
         }
+
+
+        // Substring
+
+        String sentence = "My name is Aryan";
+        String sub = sentence.substring(11);
+        System.out.println(sub);
 
     }
     
