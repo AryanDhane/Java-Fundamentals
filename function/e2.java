@@ -1,25 +1,22 @@
 package function;
 
+
+import java.util.Scanner;
+
 public class e2 {
-     public static void main(String args[]) {
-       int n = 5;
 
 
-       for(int i=1; i<=n; i++) {
-           //spaces
-           for(int j=1; j<=n-i; j++) {
-               System.out.print("  ");
-           }
+   //Multiply 2 numbers
+   public static int multiply(int a, int b) {
+       return a*b;
+   }
+   public static void main(String args[]) {
+       Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();
+       int b = sc.nextInt();
 
 
-           //stars
-           for(int j=1; j<=n; j++) {
-               System.out.print("* ");
-           }
-           System.out.println();
-       }
-    }
-
-
-    
+       int result = multiply(a, b);
+       System.out.println(result);
+   }
 }
